@@ -50,4 +50,5 @@ c. **Player Objectives** - Main character is searching for the stolen gold but t
 - - -
 # 5 Other Characters
 a. **NPCs** - Probably mostly enemies on this floor, but I am thinking of one NPC to tell the player of the item they need to defeat the boss.
+
 b. **Scale** - NPCs and enemies about the same size as the player but the boss will be much larger than the player.
