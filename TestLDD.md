@@ -1,10 +1,9 @@
 # CONTENTS
-1. [Game Overview](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#1-game-overview) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [High Concept](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#11-high-concept) <br />
-2. [Game Features](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#2-game-features) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Unique Selling Points](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#21-unique-selling-points) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. [Other Key Features](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#22-other-key-features) <br />
-3. [Game Objectives](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#3-game-objectives) <br />
+1. [Level and Game Overview](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#1-overview) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Requirements](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#11-requirements) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. [Meeting Requirements](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#12-meeting-requirements) <br />
+2. [Game Features](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#2-game-features) <br />
+3. [Context](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#3-context) <br />
 4. [Platform Recommendations](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#4-platform-recommendations) <br />
 5. [The Premise](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#5-the-premise) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Game Setting](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#51-game-setting) <br />
@@ -45,7 +44,9 @@
 - - -
 # 4 Level Units
 a. **Scale** and **Movement/Controls** - Character will only be able to sprint, walk and attack. Character will not change dimensions frequently if at all.
+
 b. **Items & Abilities** - Player will have completed 2 levels before mine. They will be able to walk, sprint, swing a sword, do a ground pound, and have some water based ability. My level will introduce the lightning blast spell.
+
 c. **Player Objectives** - Main character is searching for the stolen gold but the levels seem to just be obstacles the player comes across, as per our group discussions. I will probably have them solve a puzzle that gives them an item they need for my mini-boss that allows them to go to the next level.
 - - -
 # 5 Other Characters
