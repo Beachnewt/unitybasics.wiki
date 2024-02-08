@@ -10,18 +10,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Game Setting](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#51-game-setting) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. [Player's Role](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#52-players-role) <br />
 - - -
-# 1 Game Overview
-* **TITLE**: Cats Run this Café!
-* **PLATFORM**: PC Standalone
-* **GENRE**: Puzzle/ Simulation/ Strategy
+# 1 Overview
+* **TITLE**: Treasure of AgonDray 
+* **PLATFORM**: PC/Web
+* **GENRE**: Puzzle/ Action/ RPG
 * **RATING**: (E 10+) ESRB [Not officially rated]
 * **TARGET**: Casual gamers (ages 10+)
-## 1.1 High Concept
-Cats Run this Café is a café interior designing puzzle game where the cats determine how you build your café! Design a layout for the café to run smoothly and one that stops the cats from messing everything up. Players will have to adapt to the needs of the café and cats to complete each level.
-> The therapeutic building mechanics of many tycoon games meets a chaotic cat café! A cute puzzle game to fulfill your wholesome needs.
+## Requirements
+> Learn one new element of the game and how it interacts with the world
+> Defeat at least one unique enemy
+> Solve at least on puzzle
+> Collect at least one unique game resource that is required by the player to accomplish a goal or task
 
-![image](https://user-images.githubusercontent.com/114512809/220208587-749c5b0f-5321-415e-86db-a66a87990398.png)
-> Source: [The Ten Best Tycoon Games Across Gaming History](https://sea.ign.com/rollercoaster-tycoon-3-wild/179343/news/the-ten-best-tycoon-games-across-gaming-history) on IGN by [Dale Bashir](https://sea.ign.com/u/addil-bin-bashir)
+![image](https://www.thepopularapps.com/application/upload/Apps/2018/07/connect-dots-color-match-puzzle-7.png)
+> Source: [ThePopularApps.com](https://www.thepopularapps.com/apps/connect-dots-color-match-puzzle)
 - - -
 # 2 Game Features
 ## 2.1 Unique Selling Points
