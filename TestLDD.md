@@ -17,10 +17,10 @@
 * **RATING**: (E 10+) ESRB [Not officially rated]
 * **TARGET**: Casual gamers (ages 10+)
 ## Requirements
-> Learn one new element of the game and how it interacts with the world
-> Defeat at least one unique enemy
-> Solve at least on puzzle
-> Collect at least one unique game resource that is required by the player to accomplish a goal or task
+* Learn one new element of the game and how it interacts with the world
+* Defeat at least one unique enemy
+* Solve at least on puzzle
+* Collect at least one unique game resource that is required by the player to accomplish a goal or task
 
 ![image](https://www.thepopularapps.com/application/upload/Apps/2018/07/connect-dots-color-match-puzzle-7.png)
 > Source: [ThePopularApps.com](https://www.thepopularapps.com/apps/connect-dots-color-match-puzzle)
