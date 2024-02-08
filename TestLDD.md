@@ -25,7 +25,7 @@
 * 15 rooms with hallways and 2 isolated rooms (within the 15)
 * Use repeating elements
 ## 1.2 Meeting Requirements
-* **New element** to learn is the use of lightning powers. The player will be able to cast a spell that shoots a medium length burst of lightning forward from the player.
+* **New element** to learn is the use of lightning/electricity powers. The player will be able to cast a spell that shoots a medium length burst of lightning forward from the player.
 * The **unique enemy** will have armor that absorbs lightning which forces the player to use their previously gained spells or their basic attack.
 * There will be several **puzzles** requiring the lightning to solve. The first ideas I have include: connecting pylons with electricity and opening mechanical doors.
 * Castle and electricity themed rooms with reused assets such as doors, banners, tables, and pylons.
@@ -44,5 +44,10 @@
 * How the player will gain the spells they can cast.
 - - -
 # 4 Level Units
-a. 
+a. **Scale** and **Movement/Controls** - Character will only be able to sprint, walk and attack. Character will not change dimensions frequently if at all.
+b. **Items & Abilities** - Player will have completed 2 levels before mine. They will be able to walk, sprint, swing a sword, do a ground pound, and have some water based ability. My level will introduce the lightning blast spell.
+c. **Player Objectives** - Main character is searching for the stolen gold but the levels seem to just be obstacles the player comes across, as per our group discussions. I will probably have them solve a puzzle that gives them an item they need for my mini-boss that allows them to go to the next level.
 - - -
+# 5 Other Characters
+a. **NPCs** - Probably mostly enemies on this floor, but I am thinking of one NPC to tell the player of the item they need to defeat the boss.
+b. **Scale** - NPCs and enemies about the same size as the player but the boss will be much larger than the player.
