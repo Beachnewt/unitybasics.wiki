@@ -4,10 +4,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. [Meeting Requirements](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#12-meeting-requirements) <br />
 2. [Game Features](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#2-game-features) <br />
 3. [Context](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#3-context) <br />
-4. [Platform Recommendations](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#4-platform-recommendations) <br />
-5. [The Premise](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#5-the-premise) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Game Setting](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#51-game-setting) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. [Player's Role](https://github.com/Beachnewt/Codename-CatAllergy/wiki/Concept-Document/_edit#52-players-role) <br />
+4. [Level Units](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#4-level-units) <br />
+5. [Other Characters](https://github.com/Beachnewt/unitybasics/wiki/TestLDD#5-other-characters) <br />
 - - -
 # 1 Overview
 * **TITLE**: Treasure of AgonDray 
