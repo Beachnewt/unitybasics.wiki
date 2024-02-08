@@ -16,11 +16,15 @@
 * **GENRE**: Puzzle/ Action/ RPG
 * **RATING**: (E 10+) ESRB [Not officially rated]
 * **TARGET**: Casual gamers (ages 10+)
-## Requirements
+## 1.1 Requirements
 * Learn one new element of the game and how it interacts with the world
 * Defeat at least one unique enemy
 * Solve at least on puzzle
 * Collect at least one unique game resource that is required by the player to accomplish a goal or task
+## 2.2 Meeting Requirements
+* **New element** to learn is the use of lightning powers. The player will be able to cast a spell that shoots a medium length burst of lightning forward from the player.
+* The **unique enemy** will have armor that absorbs lightning which forces the player to use their previously gained spells or their basic attack.
+* There will be several **puzzles** requiring the lightning to solve. The first ideas I have include: connecting pylons with electricity and opening mechanical doors.
 
 ![image](https://www.thepopularapps.com/application/upload/Apps/2018/07/connect-dots-color-match-puzzle-7.png)
 > Source: [ThePopularApps.com](https://www.thepopularapps.com/apps/connect-dots-color-match-puzzle)
